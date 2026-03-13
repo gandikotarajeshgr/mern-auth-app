@@ -1,0 +1,176 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Body */
+body {
+  background: #f0f2f5;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Form Container for Signin / Signup */
+.form-container {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-5px);
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #333;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90e2;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #357ab7;
+  transform: translateY(-2px);
+}
+
+/* Paragraphs & Links */
+p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+p a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+/* Home Page Container */
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #dbdbdb;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar h2 {
+  color: #262626;
+  font-size: 24px;
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  color: #262626;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Feed container */
+.feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+/* Each Post */
+.post {
+  width: 400px;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* Post header */
+.post-header {
+  padding: 10px;
+  font-weight: bold;
+  color: #262626;
+}
+
+/* Post image */
+.post-image {
+  width: 100%;
+  display: block;
+}
+
+/* Caption */
+.post-caption {
+  padding: 10px;
+  color: #262626;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .post {
+    width: 95%;
+  }
+
+  .navbar h2 {
+    font-size: 20px;
+  }
+}
